@@ -116,9 +116,3 @@ Reduce overstocked inventory and implement better demand forecasting.
 ## 📌 Outcome
 The analysis highlights key areas where the platform can improve logistics efficiency, product visibility, seller quality, and discount strategies. These insights can help drive sustainable growth and enhance overall customer satisfaction.
 
----
-
-## 👨‍💻 Author
-Vetanshu Rajoria  
-B.Tech Computer Science Engineering  
-Data Analytics | SQL | Business Insights
